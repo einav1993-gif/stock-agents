@@ -9543,5 +9543,80 @@
     "day_low": 384.66,
     "change_pct": 0.0,
     "pnl_pct": 0.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "TSM",
+    "total_score": 45.4,
+    "decision": "🟢 קנייה חזקה",
+    "trade_type": "long",
+    "components": {
+      "tech": -3,
+      "macro": 15,
+      "news": 100,
+      "sent": 30,
+      "fund": 70,
+      "risk": -15,
+      "gap": 10,
+      "social": 0,
+      "rs": 10,
+      "cal": 0
+    },
+    "entry": 365.37,
+    "stop_loss": 350.76,
+    "target_1": 387.29,
+    "target_2": 409.21,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "IONQ",
+    "total_score": 34.0,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 29,
+      "macro": 15,
+      "news": 100,
+      "sent": -30,
+      "fund": 90,
+      "risk": -15,
+      "gap": 10,
+      "social": 0,
+      "rs": 10,
+      "cal": 0
+    },
+    "entry": 26.26,
+    "stop_loss": 25.21,
+    "target_1": 27.84,
+    "target_2": 29.41,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "MU",
+    "total_score": 32.7,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 9,
+      "macro": 15,
+      "news": 100,
+      "sent": -30,
+      "fund": 70,
+      "risk": -15,
+      "gap": 18,
+      "social": 20,
+      "rs": 10,
+      "cal": 0
+    },
+    "entry": 690.46,
+    "stop_loss": 662.84,
+    "target_1": 731.89,
+    "target_2": 773.32,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]

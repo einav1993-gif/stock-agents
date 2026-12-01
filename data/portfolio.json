@@ -1,8 +1,19 @@
 {
-  "cash": 515.870008478165,
+  "cash": 357.310008478165,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "ticker": "IONQ",
+      "date_open": "2026-12-01",
+      "shares": 6,
+      "entry": 26.26,
+      "stop_loss": 25.21,
+      "target": 27.84,
+      "score": 34.0,
+      "cost": 158.56
+    }
+  ],
   "closed_trades": [
     {
       "ticker": "HOOD",
