@@ -9618,5 +9618,80 @@
     "target_2": 773.32,
     "degraded_data": false,
     "actual_result": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "IONQ",
+    "total_score": 35.0,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 26,
+      "macro": 23,
+      "news": 100,
+      "sent": -30,
+      "fund": 90,
+      "risk": -15,
+      "gap": 10,
+      "social": 0,
+      "rs": 15,
+      "cal": 0
+    },
+    "entry": 27.89,
+    "stop_loss": 26.77,
+    "target_1": 29.56,
+    "target_2": 31.24,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "AMD",
+    "total_score": 33.5,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": -3,
+      "macro": 23,
+      "news": 100,
+      "sent": 0,
+      "fund": 70,
+      "risk": -15,
+      "gap": 10,
+      "social": 12,
+      "rs": 6,
+      "cal": 0
+    },
+    "entry": 463.7,
+    "stop_loss": 445.15,
+    "target_1": 491.52,
+    "target_2": 519.34,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "INTC",
+    "total_score": 32.8,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 23,
+      "macro": 23,
+      "news": 100,
+      "sent": 25,
+      "fund": 60,
+      "risk": -15,
+      "gap": 0,
+      "social": 12,
+      "rs": 15,
+      "cal": 0
+    },
+    "entry": 62.54,
+    "stop_loss": 60.04,
+    "target_1": 66.29,
+    "target_2": 70.04,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
