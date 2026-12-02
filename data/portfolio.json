@@ -1,29 +1,8 @@
 {
-  "cash": 231.23000847816502,
+  "cash": 516.350008478165,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [
-    {
-      "ticker": "IONQ",
-      "date_open": "2026-12-01",
-      "shares": 6,
-      "entry": 26.26,
-      "stop_loss": 25.21,
-      "target": 27.84,
-      "score": 34.0,
-      "cost": 158.56
-    },
-    {
-      "ticker": "INTC",
-      "date_open": "2026-12-02",
-      "shares": 2,
-      "entry": 62.54,
-      "stop_loss": 60.04,
-      "target": 66.29,
-      "score": 32.8,
-      "cost": 126.08
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "ticker": "HOOD",
@@ -2724,6 +2703,36 @@
       "reason": "🛑 סטופ",
       "pnl": -8.89,
       "pnl_pct": -5.13
+    },
+    {
+      "ticker": "IONQ",
+      "date_open": "2026-12-01",
+      "shares": 6,
+      "entry": 26.26,
+      "stop_loss": 25.21,
+      "target": 27.84,
+      "score": 34.0,
+      "cost": 158.56,
+      "date_close": "2026-12-02",
+      "exit": 27.84,
+      "reason": "✅ יעד",
+      "pnl": 7.48,
+      "pnl_pct": 4.72
+    },
+    {
+      "ticker": "INTC",
+      "date_open": "2026-12-02",
+      "shares": 2,
+      "entry": 62.54,
+      "stop_loss": 60.04,
+      "target": 66.29,
+      "score": 32.8,
+      "cost": 126.08,
+      "date_close": "2026-12-02",
+      "exit": 60.04,
+      "reason": "🛑 סטופ",
+      "pnl": -7.0,
+      "pnl_pct": -5.55
     }
   ],
   "equity_curve": [
@@ -3158,6 +3167,10 @@
     {
       "date": "2026-12-01",
       "equity": 514.87
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 516.35
     }
   ],
   "peak_equity": 1012.46,
