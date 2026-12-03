@@ -1,29 +1,8 @@
 {
-  "cash": 185.43000847816498,
+  "cash": 499.17000847816496,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [
-    {
-      "ticker": "IONQ",
-      "date_open": "2026-12-03",
-      "shares": 5,
-      "entry": 33.22,
-      "stop_loss": 31.9,
-      "target": 35.22,
-      "score": 38.9,
-      "cost": 167.1
-    },
-    {
-      "ticker": "RGTI",
-      "date_open": "2026-12-03",
-      "shares": 14,
-      "entry": 11.63,
-      "stop_loss": 11.16,
-      "target": 12.33,
-      "score": 33.0,
-      "cost": 163.82
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "ticker": "HOOD",
@@ -2754,6 +2733,36 @@
       "reason": "🛑 סטופ",
       "pnl": -7.0,
       "pnl_pct": -5.55
+    },
+    {
+      "ticker": "IONQ",
+      "date_open": "2026-12-03",
+      "shares": 5,
+      "entry": 33.22,
+      "stop_loss": 31.9,
+      "target": 35.22,
+      "score": 38.9,
+      "cost": 167.1,
+      "date_close": "2026-12-03",
+      "exit": 31.9,
+      "reason": "🛑 סטופ",
+      "pnl": -8.6,
+      "pnl_pct": -5.15
+    },
+    {
+      "ticker": "RGTI",
+      "date_open": "2026-12-03",
+      "shares": 14,
+      "entry": 11.63,
+      "stop_loss": 11.16,
+      "target": 12.33,
+      "score": 33.0,
+      "cost": 163.82,
+      "date_close": "2026-12-03",
+      "exit": 11.16,
+      "reason": "🛑 סטופ",
+      "pnl": -8.58,
+      "pnl_pct": -5.24
     }
   ],
   "equity_curve": [
@@ -3192,8 +3201,12 @@
     {
       "date": "2026-12-02",
       "equity": 516.35
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 499.17
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 49.15
+  "max_drawdown_pct": 50.7
 }
