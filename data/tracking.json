@@ -9813,5 +9813,80 @@
     "day_low": 465.02,
     "change_pct": 2.93,
     "pnl_pct": 2.93
+  },
+  {
+    "date": "2026-12-04",
+    "ticker": "INTC",
+    "total_score": 28.7,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": -5,
+      "macro": -10,
+      "news": 0,
+      "sent": 25,
+      "fund": 60,
+      "risk": -15,
+      "gap": -12,
+      "social": 8,
+      "rs": 0,
+      "cal": -5
+    },
+    "entry": 58.51,
+    "stop_loss": 56.17,
+    "target_1": 62.02,
+    "target_2": 65.53,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-04",
+    "ticker": "TSLA",
+    "total_score": 24.4,
+    "decision": "⚪ המתן",
+    "trade_type": "none",
+    "components": {
+      "tech": 33,
+      "macro": -10,
+      "news": 100,
+      "sent": -30,
+      "fund": 26,
+      "risk": -10,
+      "gap": 0,
+      "social": 4,
+      "rs": 0,
+      "cal": -5
+    },
+    "entry": 410.65,
+    "stop_loss": 394.22,
+    "target_1": 435.29,
+    "target_2": 459.93,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-04",
+    "ticker": "AMC",
+    "total_score": 23.1,
+    "decision": "⚪ המתן",
+    "trade_type": "none",
+    "components": {
+      "tech": 46,
+      "macro": -10,
+      "news": -20,
+      "sent": 25,
+      "fund": 30,
+      "risk": -15,
+      "gap": 0,
+      "social": 8,
+      "rs": 25,
+      "cal": -5
+    },
+    "entry": 3.29,
+    "stop_loss": 3.16,
+    "target_1": 3.49,
+    "target_2": 3.68,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
