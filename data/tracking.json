@@ -9903,5 +9903,80 @@
     "day_low": 3.04,
     "change_pct": -0.0,
     "pnl_pct": -0.0
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "AVGO",
+    "total_score": 25.6,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 0,
+      "macro": -10,
+      "news": -30,
+      "sent": -30,
+      "fund": 100,
+      "risk": -15,
+      "gap": -12,
+      "social": 12,
+      "rs": 0,
+      "cal": 8
+    },
+    "entry": 310.22,
+    "stop_loss": 297.81,
+    "target_1": 328.83,
+    "target_2": 347.45,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "TSLA",
+    "total_score": 25.4,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 21,
+      "macro": -10,
+      "news": 100,
+      "sent": 0,
+      "fund": 26,
+      "risk": -10,
+      "gap": -25,
+      "social": 20,
+      "rs": 0,
+      "cal": 0
+    },
+    "entry": 368.12,
+    "stop_loss": 353.4,
+    "target_1": 390.21,
+    "target_2": 412.29,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "RGTI",
+    "total_score": 24.2,
+    "decision": "⚪ המתן",
+    "trade_type": "none",
+    "components": {
+      "tech": 33,
+      "macro": -10,
+      "news": 40,
+      "sent": -30,
+      "fund": 60,
+      "risk": -15,
+      "gap": 0,
+      "social": 8,
+      "rs": 20,
+      "cal": 0
+    },
+    "entry": 10.88,
+    "stop_loss": 10.44,
+    "target_1": 11.53,
+    "target_2": 12.19,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
