@@ -9978,5 +9978,80 @@
     "target_2": 12.19,
     "degraded_data": false,
     "actual_result": null
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "META",
+    "total_score": 30.0,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 43,
+      "macro": 9,
+      "news": 100,
+      "sent": -30,
+      "fund": 36,
+      "risk": -10,
+      "gap": 0,
+      "social": 0,
+      "rs": 15,
+      "cal": 0
+    },
+    "entry": 660.62,
+    "stop_loss": 634.2,
+    "target_1": 700.26,
+    "target_2": 739.89,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "PLTR",
+    "total_score": 25.1,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 33,
+      "macro": 9,
+      "news": 40,
+      "sent": -30,
+      "fund": 54,
+      "risk": -10,
+      "gap": 0,
+      "social": 0,
+      "rs": 15,
+      "cal": 0
+    },
+    "entry": 184.42,
+    "stop_loss": 177.04,
+    "target_1": 195.49,
+    "target_2": 206.55,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "AMD",
+    "total_score": 22.9,
+    "decision": "⚪ המתן",
+    "trade_type": "none",
+    "components": {
+      "tech": -27,
+      "macro": 9,
+      "news": 100,
+      "sent": -30,
+      "fund": 70,
+      "risk": -15,
+      "gap": 0,
+      "social": 4,
+      "rs": -12,
+      "cal": 0
+    },
+    "entry": 418.96,
+    "stop_loss": 402.2,
+    "target_1": 444.1,
+    "target_2": 469.24,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
