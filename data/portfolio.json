@@ -1,19 +1,8 @@
 {
-  "cash": 335.35000512123133,
+  "cash": 480.5100051212313,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [
-    {
-      "ticker": "RGTI",
-      "date_open": "2026-12-08",
-      "shares": 14,
-      "entry": 10.88,
-      "stop_loss": 10.44,
-      "target": 11.53,
-      "score": 24.2,
-      "cost": 153.32
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "ticker": "HOOD",
@@ -2804,6 +2793,21 @@
       "reason": "🛑 סטופ",
       "pnl": -8.5,
       "pnl_pct": -5.14
+    },
+    {
+      "ticker": "RGTI",
+      "date_open": "2026-12-08",
+      "shares": 14,
+      "entry": 10.88,
+      "stop_loss": 10.44,
+      "target": 11.53,
+      "score": 24.2,
+      "cost": 153.32,
+      "date_close": "2026-12-09",
+      "exit": 10.44,
+      "reason": "🛑 סטופ",
+      "pnl": -8.16,
+      "pnl_pct": -5.32
     }
   ],
   "equity_curve": [
@@ -3258,8 +3262,12 @@
     {
       "date": "2026-12-08",
       "equity": 487.67
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 480.51
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 51.83
+  "max_drawdown_pct": 52.54
 }
