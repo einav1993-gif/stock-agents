@@ -10083,5 +10083,80 @@
     "day_low": 414.68,
     "change_pct": -0.0,
     "pnl_pct": -0.0
+  },
+  {
+    "date": "2026-12-10",
+    "ticker": "INTC",
+    "total_score": 42.5,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 12,
+      "macro": 9,
+      "news": 90,
+      "sent": 25,
+      "fund": 60,
+      "risk": -15,
+      "gap": 0,
+      "social": 8,
+      "rs": 6,
+      "cal": -5
+    },
+    "entry": 57.55,
+    "stop_loss": 55.25,
+    "target_1": 61.0,
+    "target_2": 64.46,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-10",
+    "ticker": "MU",
+    "total_score": 34.0,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 42,
+      "macro": 9,
+      "news": 100,
+      "sent": 0,
+      "fund": 40,
+      "risk": -15,
+      "gap": 0,
+      "social": 20,
+      "rs": 15,
+      "cal": -5
+    },
+    "entry": 739.08,
+    "stop_loss": 709.52,
+    "target_1": 783.42,
+    "target_2": 827.77,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-10",
+    "ticker": "AMC",
+    "total_score": 33.2,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 34,
+      "macro": 9,
+      "news": 100,
+      "sent": 25,
+      "fund": 30,
+      "risk": -15,
+      "gap": 0,
+      "social": 0,
+      "rs": 15,
+      "cal": -5
+    },
+    "entry": 3.57,
+    "stop_loss": 3.43,
+    "target_1": 3.78,
+    "target_2": 4.0,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
