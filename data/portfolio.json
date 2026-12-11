@@ -1,29 +1,8 @@
 {
-  "cash": 206.3300051212313,
+  "cash": 481.1500051212313,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [
-    {
-      "ticker": "INTC",
-      "date_open": "2026-12-10",
-      "shares": 2,
-      "entry": 57.55,
-      "stop_loss": 55.25,
-      "target": 61.0,
-      "score": 42.5,
-      "cost": 116.1
-    },
-    {
-      "ticker": "AMC",
-      "date_open": "2026-12-10",
-      "shares": 44,
-      "entry": 3.57,
-      "stop_loss": 3.43,
-      "target": 3.78,
-      "score": 33.2,
-      "cost": 158.08
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "ticker": "HOOD",
@@ -2829,6 +2808,36 @@
       "reason": "🛑 סטופ",
       "pnl": -8.16,
       "pnl_pct": -5.32
+    },
+    {
+      "ticker": "INTC",
+      "date_open": "2026-12-10",
+      "shares": 2,
+      "entry": 57.55,
+      "stop_loss": 55.25,
+      "target": 61.0,
+      "score": 42.5,
+      "cost": 116.1,
+      "date_close": "2026-12-11",
+      "exit": 55.25,
+      "reason": "🛑 סטופ",
+      "pnl": -6.6,
+      "pnl_pct": -5.68
+    },
+    {
+      "ticker": "AMC",
+      "date_open": "2026-12-10",
+      "shares": 44,
+      "entry": 3.57,
+      "stop_loss": 3.43,
+      "target": 3.78,
+      "score": 33.2,
+      "cost": 158.08,
+      "date_close": "2026-12-11",
+      "exit": 3.78,
+      "reason": "✅ יעד",
+      "pnl": 7.24,
+      "pnl_pct": 4.58
     }
   ],
   "equity_curve": [
@@ -3291,6 +3300,10 @@
     {
       "date": "2026-12-10",
       "equity": 478.51
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 481.15
     }
   ],
   "peak_equity": 1012.46,
