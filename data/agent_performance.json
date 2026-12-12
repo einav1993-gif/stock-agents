@@ -1,39 +1,39 @@
 {
   "tech": {
     "correct": 128,
-    "wrong": 156
+    "wrong": 158
   },
   "macro": {
-    "correct": 103,
-    "wrong": 112
+    "correct": 104,
+    "wrong": 114
   },
   "news": {
-    "correct": 135,
-    "wrong": 191
+    "correct": 137,
+    "wrong": 192
   },
   "sent": {
     "correct": 112,
-    "wrong": 125
+    "wrong": 126
   },
   "fund": {
-    "correct": 133,
-    "wrong": 191
+    "correct": 135,
+    "wrong": 192
   },
   "risk": {
-    "correct": 184,
-    "wrong": 130
+    "correct": 185,
+    "wrong": 132
   },
   "gap": {
-    "correct": 67,
+    "correct": 69,
     "wrong": 71
   },
   "rs": {
-    "correct": 128,
-    "wrong": 136
+    "correct": 130,
+    "wrong": 137
   },
   "social": {
     "correct": 61,
-    "wrong": 104
+    "wrong": 105
   },
   "cal": {
     "correct": 9,
