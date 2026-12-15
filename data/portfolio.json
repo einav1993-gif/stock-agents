@@ -1,8 +1,29 @@
 {
-  "cash": 481.1500051212313,
+  "cash": 200.9700051212313,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "ticker": "NIO",
+      "date_open": "2026-12-15",
+      "shares": 58,
+      "entry": 2.76,
+      "stop_loss": 2.65,
+      "target": 2.93,
+      "score": 35.0,
+      "cost": 161.08
+    },
+    {
+      "ticker": "MSTR",
+      "date_open": "2026-12-15",
+      "shares": 2,
+      "entry": 59.05,
+      "stop_loss": 56.69,
+      "target": 62.59,
+      "score": 27.5,
+      "cost": 119.1
+    }
+  ],
   "closed_trades": [
     {
       "ticker": "HOOD",
