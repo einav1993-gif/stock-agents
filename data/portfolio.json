@@ -3373,8 +3373,12 @@
     {
       "date": "2026-12-15",
       "equity": 466.05
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 463.05
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 53.97
+  "max_drawdown_pct": 54.26
 }
