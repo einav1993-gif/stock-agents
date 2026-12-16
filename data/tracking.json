@@ -10428,5 +10428,80 @@
     "target_2": 66.14,
     "degraded_data": false,
     "actual_result": null
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "MU",
+    "total_score": 46.1,
+    "decision": "🟢 קנייה חזקה",
+    "trade_type": "long",
+    "components": {
+      "tech": 22,
+      "macro": 15,
+      "news": 100,
+      "sent": -30,
+      "fund": 100,
+      "risk": -15,
+      "gap": 18,
+      "social": 12,
+      "rs": 15,
+      "cal": -5
+    },
+    "entry": 801.79,
+    "stop_loss": 769.72,
+    "target_1": 849.9,
+    "target_2": 898.0,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "INTC",
+    "total_score": 40.4,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 0,
+      "macro": 15,
+      "news": 60,
+      "sent": 25,
+      "fund": 60,
+      "risk": -15,
+      "gap": 18,
+      "social": 0,
+      "rs": 6,
+      "cal": -5
+    },
+    "entry": 53.65,
+    "stop_loss": 51.5,
+    "target_1": 56.87,
+    "target_2": 60.09,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "AVGO",
+    "total_score": 32.6,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 26,
+      "macro": 15,
+      "news": 100,
+      "sent": -30,
+      "fund": 70,
+      "risk": -10,
+      "gap": 10,
+      "social": 0,
+      "rs": 15,
+      "cal": -5
+    },
+    "entry": 360.68,
+    "stop_loss": 346.25,
+    "target_1": 382.32,
+    "target_2": 403.96,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
