@@ -10353,5 +10353,80 @@
     "day_low": 175.5,
     "change_pct": 1.85,
     "pnl_pct": 1.85
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "NIO",
+    "total_score": 33.8,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 27,
+      "macro": 5,
+      "news": 70,
+      "sent": 0,
+      "fund": 76,
+      "risk": -15,
+      "gap": 18,
+      "social": 0,
+      "rs": 25,
+      "cal": -5
+    },
+    "entry": 2.76,
+    "stop_loss": 2.65,
+    "target_1": 2.93,
+    "target_2": 3.09,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "GME",
+    "total_score": 33.0,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 12,
+      "macro": 5,
+      "news": 0,
+      "sent": 30,
+      "fund": 60,
+      "risk": -10,
+      "gap": 0,
+      "social": 8,
+      "rs": -12,
+      "cal": -5
+    },
+    "entry": 20.17,
+    "stop_loss": 19.36,
+    "target_1": 21.38,
+    "target_2": 22.59,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "MSTR",
+    "total_score": 25.4,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 20,
+      "macro": 5,
+      "news": 70,
+      "sent": -30,
+      "fund": 90,
+      "risk": -15,
+      "gap": 0,
+      "social": 0,
+      "rs": -12,
+      "cal": -5
+    },
+    "entry": 59.05,
+    "stop_loss": 56.69,
+    "target_1": 62.59,
+    "target_2": 66.14,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
