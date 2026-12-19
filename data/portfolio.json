@@ -1,39 +1,8 @@
 {
-  "cash": 16.980005121231272,
+  "cash": 433.93000512123126,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [
-    {
-      "ticker": "IONQ",
-      "date_open": "2026-12-18",
-      "shares": 4,
-      "entry": 35.65,
-      "stop_loss": 34.22,
-      "target": 37.79,
-      "score": 36.4,
-      "cost": 143.6
-    },
-    {
-      "ticker": "SOFI",
-      "date_open": "2026-12-18",
-      "shares": 11,
-      "entry": 13.04,
-      "stop_loss": 12.52,
-      "target": 13.82,
-      "score": 32.8,
-      "cost": 144.44
-    },
-    {
-      "ticker": "NIO",
-      "date_open": "2026-12-18",
-      "shares": 57,
-      "entry": 2.66,
-      "stop_loss": 2.55,
-      "target": 2.82,
-      "score": 30.3,
-      "cost": 152.62
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "ticker": "HOOD",
@@ -2944,6 +2913,51 @@
       "reason": "🛑 סטופ",
       "pnl": -6.72,
       "pnl_pct": -5.64
+    },
+    {
+      "ticker": "IONQ",
+      "date_open": "2026-12-18",
+      "shares": 4,
+      "entry": 35.65,
+      "stop_loss": 34.22,
+      "target": 37.79,
+      "score": 36.4,
+      "cost": 143.6,
+      "date_close": "2026-12-19",
+      "exit": 34.22,
+      "reason": "🛑 סטופ",
+      "pnl": -7.72,
+      "pnl_pct": -5.38
+    },
+    {
+      "ticker": "SOFI",
+      "date_open": "2026-12-18",
+      "shares": 11,
+      "entry": 13.04,
+      "stop_loss": 12.52,
+      "target": 13.82,
+      "score": 32.8,
+      "cost": 144.44,
+      "date_close": "2026-12-19",
+      "exit": 12.52,
+      "reason": "🛑 סטופ",
+      "pnl": -7.72,
+      "pnl_pct": -5.34
+    },
+    {
+      "ticker": "NIO",
+      "date_open": "2026-12-18",
+      "shares": 57,
+      "entry": 2.66,
+      "stop_loss": 2.55,
+      "target": 2.82,
+      "score": 30.3,
+      "cost": 152.62,
+      "date_close": "2026-12-19",
+      "exit": 2.55,
+      "reason": "🛑 סטופ",
+      "pnl": -8.27,
+      "pnl_pct": -5.42
     }
   ],
   "equity_curve": [
@@ -3430,8 +3444,12 @@
     {
       "date": "2026-12-18",
       "equity": 457.64
+    },
+    {
+      "date": "2026-12-19",
+      "equity": 433.93
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 55.39
+  "max_drawdown_pct": 57.14
 }
