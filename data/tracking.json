@@ -10803,5 +10803,80 @@
     "day_low": 20.26,
     "change_pct": -0.0,
     "pnl_pct": 6.0
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "INTC",
+    "total_score": 41.7,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 19,
+      "macro": 8,
+      "news": 80,
+      "sent": 25,
+      "fund": 60,
+      "risk": -15,
+      "gap": -12,
+      "social": 8,
+      "rs": 10,
+      "cal": 0
+    },
+    "entry": 56.81,
+    "stop_loss": 54.54,
+    "target_1": 60.22,
+    "target_2": 63.63,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "TSM",
+    "total_score": 39.1,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 9,
+      "macro": 8,
+      "news": 40,
+      "sent": 30,
+      "fund": 70,
+      "risk": -10,
+      "gap": -12,
+      "social": 8,
+      "rs": 10,
+      "cal": 0
+    },
+    "entry": 346.18,
+    "stop_loss": 332.33,
+    "target_1": 366.95,
+    "target_2": 387.72,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "RIVN",
+    "total_score": 31.9,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 33,
+      "macro": 8,
+      "news": 100,
+      "sent": -30,
+      "fund": 76,
+      "risk": -10,
+      "gap": 0,
+      "social": 0,
+      "rs": 10,
+      "cal": 0
+    },
+    "entry": 13.27,
+    "stop_loss": 12.74,
+    "target_1": 14.07,
+    "target_2": 14.87,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
