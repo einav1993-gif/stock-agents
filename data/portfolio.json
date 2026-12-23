@@ -1,5 +1,5 @@
 {
-  "cash": 188.15000306129474,
+  "cash": 17.310003061294736,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
@@ -22,6 +22,16 @@
       "target": 14.07,
       "score": 31.9,
       "cost": 133.7
+    },
+    {
+      "ticker": "GME",
+      "date_open": "2026-12-23",
+      "shares": 8,
+      "entry": 21.23,
+      "stop_loss": 20.38,
+      "target": 22.5,
+      "score": 33.9,
+      "cost": 170.84
     }
   ],
   "closed_trades": [
