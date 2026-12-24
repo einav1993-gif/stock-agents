@@ -10827,7 +10827,12 @@
     "target_1": 60.22,
     "target_2": 63.63,
     "degraded_data": false,
-    "actual_result": null
+    "actual_result": "neither",
+    "close_price": 56.87,
+    "day_high": 57.35,
+    "day_low": 55.44,
+    "change_pct": 0.11,
+    "pnl_pct": 0.11
   },
   {
     "date": "2026-12-22",
@@ -10852,7 +10857,12 @@
     "target_1": 366.95,
     "target_2": 387.72,
     "degraded_data": false,
-    "actual_result": null
+    "actual_result": "neither",
+    "close_price": 347.09,
+    "day_high": 347.19,
+    "day_low": 341.33,
+    "change_pct": 0.26,
+    "pnl_pct": 0.26
   },
   {
     "date": "2026-12-22",
@@ -10877,7 +10887,12 @@
     "target_1": 14.07,
     "target_2": 14.87,
     "degraded_data": false,
-    "actual_result": null
+    "actual_result": "neither",
+    "close_price": 13.14,
+    "day_high": 13.85,
+    "day_low": 13.1,
+    "change_pct": -0.98,
+    "pnl_pct": -0.98
   },
   {
     "date": "2026-12-23",

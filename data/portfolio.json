@@ -1,28 +1,8 @@
 {
-  "cash": 17.310003061294736,
+  "cash": 260.45000435829184,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
-    {
-      "ticker": "INTC",
-      "date_open": "2026-12-22",
-      "shares": 2,
-      "entry": 56.81,
-      "stop_loss": 54.54,
-      "target": 60.22,
-      "score": 41.7,
-      "cost": 114.62
-    },
-    {
-      "ticker": "RIVN",
-      "date_open": "2026-12-22",
-      "shares": 10,
-      "entry": 13.27,
-      "stop_loss": 12.74,
-      "target": 14.07,
-      "score": 31.9,
-      "cost": 133.7
-    },
     {
       "ticker": "GME",
       "date_open": "2026-12-23",
@@ -3034,6 +3014,36 @@
       "reason": "✅ יעד",
       "pnl": 6.54,
       "pnl_pct": 4.57
+    },
+    {
+      "ticker": "INTC",
+      "date_open": "2026-12-22",
+      "shares": 2,
+      "entry": 56.81,
+      "stop_loss": 54.54,
+      "target": 60.22,
+      "score": 41.7,
+      "cost": 114.62,
+      "date_close": "2026-12-24",
+      "exit": 56.87,
+      "reason": "🔔 סגירת יום",
+      "pnl": -1.88,
+      "pnl_pct": -1.64
+    },
+    {
+      "ticker": "RIVN",
+      "date_open": "2026-12-22",
+      "shares": 10,
+      "entry": 13.27,
+      "stop_loss": 12.74,
+      "target": 14.07,
+      "score": 31.9,
+      "cost": 133.7,
+      "date_close": "2026-12-24",
+      "exit": 13.14,
+      "reason": "🔔 סגירת יום",
+      "pnl": -3.3,
+      "pnl_pct": -2.47
     }
   ],
   "equity_curve": [
@@ -3532,8 +3542,12 @@
     {
       "date": "2026-12-23",
       "equity": 445.15
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 424.77
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 57.14
+  "max_drawdown_pct": 58.05
 }
