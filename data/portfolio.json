@@ -1,5 +1,5 @@
 {
-  "cash": 260.45000435829184,
+  "cash": 28.210004358291854,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
@@ -12,6 +12,26 @@
       "target": 22.5,
       "score": 33.9,
       "cost": 170.84
+    },
+    {
+      "ticker": "COIN",
+      "date_open": "2026-12-24",
+      "shares": 1,
+      "entry": 101.72,
+      "stop_loss": 97.65,
+      "target": 107.82,
+      "score": 28.6,
+      "cost": 102.72
+    },
+    {
+      "ticker": "QBTS",
+      "date_open": "2026-12-24",
+      "shares": 14,
+      "entry": 9.18,
+      "stop_loss": 8.81,
+      "target": 9.73,
+      "score": 26.5,
+      "cost": 129.52
     }
   ],
   "closed_trades": [
