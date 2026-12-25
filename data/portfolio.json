@@ -1,18 +1,8 @@
 {
-  "cash": 28.210004358291854,
+  "cash": 198.41000130653404,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
-    {
-      "ticker": "GME",
-      "date_open": "2026-12-23",
-      "shares": 8,
-      "entry": 21.23,
-      "stop_loss": 20.38,
-      "target": 22.5,
-      "score": 33.9,
-      "cost": 170.84
-    },
     {
       "ticker": "COIN",
       "date_open": "2026-12-24",
@@ -3064,6 +3054,21 @@
       "reason": "🔔 סגירת יום",
       "pnl": -3.3,
       "pnl_pct": -2.47
+    },
+    {
+      "ticker": "GME",
+      "date_open": "2026-12-23",
+      "shares": 8,
+      "entry": 21.23,
+      "stop_loss": 20.38,
+      "target": 22.5,
+      "score": 33.9,
+      "cost": 170.84,
+      "date_close": "2026-12-25",
+      "exit": 21.4,
+      "reason": "🔔 סגירת יום",
+      "pnl": -0.64,
+      "pnl_pct": -0.37
     }
   ],
   "equity_curve": [
@@ -3566,8 +3571,12 @@
     {
       "date": "2026-12-24",
       "equity": 424.77
+    },
+    {
+      "date": "2026-12-25",
+      "equity": 422.15
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 58.05
+  "max_drawdown_pct": 58.3
 }
