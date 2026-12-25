@@ -1,5 +1,5 @@
 {
-  "cash": 198.41000130653404,
+  "cash": 26.200001306534034,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
@@ -22,6 +22,16 @@
       "target": 9.73,
       "score": 26.5,
       "cost": 129.52
+    },
+    {
+      "ticker": "INTC",
+      "date_open": "2026-12-25",
+      "shares": 3,
+      "entry": 57.07,
+      "stop_loss": 54.79,
+      "target": 60.49,
+      "score": 29.8,
+      "cost": 172.21
     }
   ],
   "closed_trades": [
