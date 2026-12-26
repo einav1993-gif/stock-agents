@@ -1,28 +1,8 @@
 {
-  "cash": 26.200001306534034,
+  "cash": 254.4400067996981,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
-    {
-      "ticker": "COIN",
-      "date_open": "2026-12-24",
-      "shares": 1,
-      "entry": 101.72,
-      "stop_loss": 97.65,
-      "target": 107.82,
-      "score": 28.6,
-      "cost": 102.72
-    },
-    {
-      "ticker": "QBTS",
-      "date_open": "2026-12-24",
-      "shares": 14,
-      "entry": 9.18,
-      "stop_loss": 8.81,
-      "target": 9.73,
-      "score": 26.5,
-      "cost": 129.52
-    },
     {
       "ticker": "INTC",
       "date_open": "2026-12-25",
@@ -3079,6 +3059,36 @@
       "reason": "🔔 סגירת יום",
       "pnl": -0.64,
       "pnl_pct": -0.37
+    },
+    {
+      "ticker": "COIN",
+      "date_open": "2026-12-24",
+      "shares": 1,
+      "entry": 101.72,
+      "stop_loss": 97.65,
+      "target": 107.82,
+      "score": 28.6,
+      "cost": 102.72,
+      "date_close": "2026-12-26",
+      "exit": 101.72,
+      "reason": "🔔 סגירת יום",
+      "pnl": -2.0,
+      "pnl_pct": -1.95
+    },
+    {
+      "ticker": "QBTS",
+      "date_open": "2026-12-24",
+      "shares": 14,
+      "entry": 9.18,
+      "stop_loss": 8.81,
+      "target": 9.73,
+      "score": 26.5,
+      "cost": 129.52,
+      "date_close": "2026-12-26",
+      "exit": 9.18,
+      "reason": "🔔 סגירת יום",
+      "pnl": -2.0,
+      "pnl_pct": -1.54
     }
   ],
   "equity_curve": [
@@ -3585,6 +3595,10 @@
     {
       "date": "2026-12-25",
       "equity": 422.15
+    },
+    {
+      "date": "2026-12-26",
+      "equity": 425.65
     }
   ],
   "peak_equity": 1012.46,
