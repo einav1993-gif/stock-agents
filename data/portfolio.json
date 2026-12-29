@@ -1,39 +1,8 @@
 {
-  "cash": 0.5000067996980988,
+  "cash": 424.75999868392967,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [
-    {
-      "ticker": "INTC",
-      "date_open": "2026-12-25",
-      "shares": 3,
-      "entry": 57.07,
-      "stop_loss": 54.79,
-      "target": 60.49,
-      "score": 29.8,
-      "cost": 172.21
-    },
-    {
-      "ticker": "AMC",
-      "date_open": "2026-12-28",
-      "shares": 33,
-      "entry": 3.78,
-      "stop_loss": 3.63,
-      "target": 4.01,
-      "score": 31.7,
-      "cost": 125.74
-    },
-    {
-      "ticker": "MSTR",
-      "date_open": "2026-12-28",
-      "shares": 2,
-      "entry": 63.6,
-      "stop_loss": 61.06,
-      "target": 67.42,
-      "score": 30.4,
-      "cost": 128.2
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "ticker": "HOOD",
@@ -3109,6 +3078,51 @@
       "reason": "🔔 סגירת יום",
       "pnl": -2.0,
       "pnl_pct": -1.54
+    },
+    {
+      "ticker": "INTC",
+      "date_open": "2026-12-25",
+      "shares": 3,
+      "entry": 57.07,
+      "stop_loss": 54.79,
+      "target": 60.49,
+      "score": 29.8,
+      "cost": 172.21,
+      "date_close": "2026-12-29",
+      "exit": 58.44,
+      "reason": "🔔 סגירת יום",
+      "pnl": 2.11,
+      "pnl_pct": 1.23
+    },
+    {
+      "ticker": "AMC",
+      "date_open": "2026-12-28",
+      "shares": 33,
+      "entry": 3.78,
+      "stop_loss": 3.63,
+      "target": 4.01,
+      "score": 31.7,
+      "cost": 125.74,
+      "date_close": "2026-12-29",
+      "exit": 3.78,
+      "reason": "🔔 סגירת יום",
+      "pnl": -2.0,
+      "pnl_pct": -1.59
+    },
+    {
+      "ticker": "MSTR",
+      "date_open": "2026-12-28",
+      "shares": 2,
+      "entry": 63.6,
+      "stop_loss": 61.06,
+      "target": 67.42,
+      "score": 30.4,
+      "cost": 128.2,
+      "date_close": "2026-12-29",
+      "exit": 63.6,
+      "reason": "🔔 סגירת יום",
+      "pnl": -2.0,
+      "pnl_pct": -1.56
     }
   ],
   "equity_curve": [
@@ -3619,6 +3633,10 @@
     {
       "date": "2026-12-26",
       "equity": 425.65
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 424.76
     }
   ],
   "peak_equity": 1012.46,
