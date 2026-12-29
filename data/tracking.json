@@ -11238,5 +11238,80 @@
     "day_low": 62.24,
     "change_pct": -0.0,
     "pnl_pct": -0.0
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "HOOD",
+    "total_score": 31.1,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 4,
+      "macro": 13,
+      "news": 0,
+      "sent": -5,
+      "fund": 60,
+      "risk": -10,
+      "gap": 0,
+      "social": 8,
+      "rs": 0,
+      "cal": 0
+    },
+    "entry": 72.19,
+    "stop_loss": 69.3,
+    "target_1": 76.52,
+    "target_2": 80.85,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MSTR",
+    "total_score": 29.0,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": -8,
+      "macro": 13,
+      "news": 100,
+      "sent": -30,
+      "fund": 90,
+      "risk": -15,
+      "gap": 0,
+      "social": 0,
+      "rs": 10,
+      "cal": 0
+    },
+    "entry": 62.09,
+    "stop_loss": 59.61,
+    "target_1": 65.82,
+    "target_2": 69.54,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "XPEV",
+    "total_score": 29.0,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 7,
+      "macro": 13,
+      "news": 80,
+      "sent": 0,
+      "fund": 36,
+      "risk": -10,
+      "gap": 18,
+      "social": 0,
+      "rs": 6,
+      "cal": 0
+    },
+    "entry": 9.27,
+    "stop_loss": 8.89,
+    "target_1": 9.82,
+    "target_2": 10.38,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]

@@ -1,8 +1,39 @@
 {
-  "cash": 424.75999868392967,
+  "cash": 86.33999868392968,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "ticker": "HOOD",
+      "date_open": "2026-12-29",
+      "shares": 1,
+      "entry": 72.19,
+      "stop_loss": 69.3,
+      "target": 76.52,
+      "score": 31.1,
+      "cost": 73.19
+    },
+    {
+      "ticker": "MSTR",
+      "date_open": "2026-12-29",
+      "shares": 2,
+      "entry": 62.09,
+      "stop_loss": 59.61,
+      "target": 65.82,
+      "score": 29.0,
+      "cost": 125.18
+    },
+    {
+      "ticker": "XPEV",
+      "date_open": "2026-12-29",
+      "shares": 15,
+      "entry": 9.27,
+      "stop_loss": 8.89,
+      "target": 9.82,
+      "score": 29.0,
+      "cost": 140.05
+    }
+  ],
   "closed_trades": [
     {
       "ticker": "HOOD",
