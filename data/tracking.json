@@ -11403,5 +11403,80 @@
     "target_2": 10.22,
     "degraded_data": false,
     "actual_result": null
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MRNA",
+    "total_score": 25.5,
+    "decision": "🟡 לונג — בחן מקרוב",
+    "trade_type": "long",
+    "components": {
+      "tech": 33,
+      "macro": 8,
+      "news": 100,
+      "sent": 0,
+      "fund": -10,
+      "risk": -15,
+      "gap": 0,
+      "social": 0,
+      "rs": 0,
+      "cal": 0
+    },
+    "entry": 253.58,
+    "stop_loss": 243.44,
+    "target_1": 268.79,
+    "target_2": 284.01,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "INTC",
+    "total_score": 21.8,
+    "decision": "⚪ המתן",
+    "trade_type": "none",
+    "components": {
+      "tech": -3,
+      "macro": 8,
+      "news": -100,
+      "sent": 25,
+      "fund": 60,
+      "risk": -10,
+      "gap": 0,
+      "social": 0,
+      "rs": -12,
+      "cal": 0
+    },
+    "entry": 55.44,
+    "stop_loss": 53.22,
+    "target_1": 58.77,
+    "target_2": 62.09,
+    "degraded_data": false,
+    "actual_result": null
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MU",
+    "total_score": 21.7,
+    "decision": "⚪ המתן",
+    "trade_type": "none",
+    "components": {
+      "tech": -27,
+      "macro": 8,
+      "news": 100,
+      "sent": -30,
+      "fund": 70,
+      "risk": -15,
+      "gap": 0,
+      "social": -8,
+      "rs": -12,
+      "cal": 0
+    },
+    "entry": 682.57,
+    "stop_loss": 655.27,
+    "target_1": 723.52,
+    "target_2": 764.48,
+    "degraded_data": false,
+    "actual_result": null
   }
 ]
