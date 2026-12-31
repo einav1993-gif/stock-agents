@@ -1,39 +1,8 @@
 {
-  "cash": 86.33999868392968,
+  "cash": 420.28000589370754,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
-  "open_positions": [
-    {
-      "ticker": "HOOD",
-      "date_open": "2026-12-29",
-      "shares": 1,
-      "entry": 72.19,
-      "stop_loss": 69.3,
-      "target": 76.52,
-      "score": 31.1,
-      "cost": 73.19
-    },
-    {
-      "ticker": "MSTR",
-      "date_open": "2026-12-29",
-      "shares": 2,
-      "entry": 62.09,
-      "stop_loss": 59.61,
-      "target": 65.82,
-      "score": 29.0,
-      "cost": 125.18
-    },
-    {
-      "ticker": "XPEV",
-      "date_open": "2026-12-29",
-      "shares": 15,
-      "entry": 9.27,
-      "stop_loss": 8.89,
-      "target": 9.82,
-      "score": 29.0,
-      "cost": 140.05
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "ticker": "HOOD",
@@ -3154,6 +3123,51 @@
       "reason": "🔔 סגירת יום",
       "pnl": -2.0,
       "pnl_pct": -1.56
+    },
+    {
+      "ticker": "HOOD",
+      "date_open": "2026-12-29",
+      "shares": 1,
+      "entry": 72.19,
+      "stop_loss": 69.3,
+      "target": 76.52,
+      "score": 31.1,
+      "cost": 73.19,
+      "date_close": "2026-12-31",
+      "exit": 72.07,
+      "reason": "🔔 סגירת יום",
+      "pnl": -2.12,
+      "pnl_pct": -2.9
+    },
+    {
+      "ticker": "MSTR",
+      "date_open": "2026-12-29",
+      "shares": 2,
+      "entry": 62.09,
+      "stop_loss": 59.61,
+      "target": 65.82,
+      "score": 29.0,
+      "cost": 125.18,
+      "date_close": "2026-12-31",
+      "exit": 62.61,
+      "reason": "🔔 סגירת יום",
+      "pnl": -0.96,
+      "pnl_pct": -0.77
+    },
+    {
+      "ticker": "XPEV",
+      "date_open": "2026-12-29",
+      "shares": 15,
+      "entry": 9.27,
+      "stop_loss": 8.89,
+      "target": 9.82,
+      "score": 29.0,
+      "cost": 140.05,
+      "date_close": "2026-12-31",
+      "exit": 9.31,
+      "reason": "🔔 סגירת יום",
+      "pnl": -1.4,
+      "pnl_pct": -1.0
     }
   ],
   "equity_curve": [
@@ -3672,8 +3686,12 @@
     {
       "date": "2026-12-30",
       "equity": 423.42
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 420.28
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 58.3
+  "max_drawdown_pct": 58.49
 }
