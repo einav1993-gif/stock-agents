@@ -1,5 +1,5 @@
 {
-  "cash": 308.40000589370754,
+  "cash": 153.50000589370757,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
@@ -12,6 +12,16 @@
       "target": 58.77,
       "score": 21.8,
       "cost": 111.88
+    },
+    {
+      "ticker": "SMCI",
+      "date_open": "2027-01-01",
+      "shares": 6,
+      "entry": 25.65,
+      "stop_loss": 24.62,
+      "target": 27.19,
+      "score": 31.6,
+      "cost": 154.9
     }
   ],
   "closed_trades": [
