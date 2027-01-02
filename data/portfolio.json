@@ -1,18 +1,8 @@
 {
-  "cash": 153.50000589370757,
+  "cash": 263.5400068092349,
   "start_cash": 1000.0,
   "start_date": "2026-07-05",
   "open_positions": [
-    {
-      "ticker": "INTC",
-      "date_open": "2026-12-31",
-      "shares": 2,
-      "entry": 55.44,
-      "stop_loss": 53.22,
-      "target": 58.77,
-      "score": 21.8,
-      "cost": 111.88
-    },
     {
       "ticker": "SMCI",
       "date_open": "2027-01-01",
@@ -3189,6 +3179,21 @@
       "reason": "🔔 סגירת יום",
       "pnl": -1.4,
       "pnl_pct": -1.0
+    },
+    {
+      "ticker": "INTC",
+      "date_open": "2026-12-31",
+      "shares": 2,
+      "entry": 55.44,
+      "stop_loss": 53.22,
+      "target": 58.77,
+      "score": 21.8,
+      "cost": 111.88,
+      "date_close": "2027-01-02",
+      "exit": 55.52,
+      "reason": "🔔 סגירת יום",
+      "pnl": -1.84,
+      "pnl_pct": -1.64
     }
   ],
   "equity_curve": [
@@ -3715,8 +3720,12 @@
     {
       "date": "2027-01-01",
       "equity": 421.54
+    },
+    {
+      "date": "2027-01-02",
+      "equity": 417.44
     }
   ],
   "peak_equity": 1012.46,
-  "max_drawdown_pct": 58.49
+  "max_drawdown_pct": 58.77
 }
